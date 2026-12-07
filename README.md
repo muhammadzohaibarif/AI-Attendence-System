@@ -9,7 +9,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-**Programming for AI** · Section A · **Group 6**, led by Saad
+**Programming for AI** · Section A · 
 
 [Features](#-features) · [How It Works](#-how-it-works) · [Getting Started](#-getting-started) · [Our Journey](#-our-journey) · [Roadmap](#-roadmap)
 
